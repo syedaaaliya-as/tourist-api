@@ -1,3 +1,4 @@
+requests
 fastapi
 uvicorn[standard]
 pandas
@@ -6,3 +7,4 @@ scikit-learn
 python-multipart
 geopy
 haversine
+python-dotenv
