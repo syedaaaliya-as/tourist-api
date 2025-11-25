@@ -7,6 +7,16 @@ import requests
 
 app = FastAPI(title="Context-Aware Tourist Recommender")
 
+# -------------------------
+# ROOT ROUTE (IMPORTANT FOR RENDER)
+# -------------------------
+@app.get("/")
+def home():
+    return {
+        "message": "Tourist API is running successfully!",
+        "usage": "Use /recommend?user_pref_text=beach&lat=12.9&lon=77.6"
+    }
+
 # Load model
 rec = ContextAwareRecommender()
 
