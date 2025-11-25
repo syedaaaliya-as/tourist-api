@@ -1,0 +1,41 @@
+poi_id,name,latitude,longitude,tags,description,opening
+1,Beach 1,28.65325527719805,77.19626884577411,outdoor;relax;water,"Beach 1 is a outdoor, relax, water place popular with visitors.",morning
+2,Restaurant 2,28.62957977214131,77.24950937355952,food;indoor;romance,"Restaurant 2 is a food, indoor, romance place popular with visitors.",evening
+3,Market 3,28.653209292777266,77.2373498093527,food;shopping;outdoor,"Market 3 is a food, shopping, outdoor place popular with visitors.",morning
+4,Park 4,28.55226224182517,77.16830108120762,outdoor;family;relax,"Park 4 is a outdoor, family, relax place popular with visitors.",evening
+5,Beach 5,28.64891025385204,77.26230439137832,outdoor;relax;water,"Beach 5 is a outdoor, relax, water place popular with visitors.",evening
+6,Park 6,28.682849730817946,77.20470583034374,outdoor;family;relax,"Park 6 is a outdoor, family, relax place popular with visitors.",all_day
+7,Restaurant 7,28.599077599844293,77.20528801314833,food;indoor;romance,"Restaurant 7 is a food, indoor, romance place popular with visitors.",all_day
+8,Market 8,28.57737092355086,77.27623913733707,food;shopping;outdoor,"Market 8 is a food, shopping, outdoor place popular with visitors.",morning
+9,Restaurant 9,28.649291274842504,77.19554841501989,food;indoor;romance,"Restaurant 9 is a food, indoor, romance place popular with visitors.",all_day
+10,Beach 10,28.563498896718393,77.23037504910882,outdoor;relax;water,"Beach 10 is a outdoor, relax, water place popular with visitors.",evening
+11,Park 11,28.692992780256937,77.20163583609549,outdoor;family;relax,"Park 11 is a outdoor, family, relax place popular with visitors.",all_day
+12,Market 12,28.631842854783134,77.13748071221384,food;shopping;outdoor,"Market 12 is a food, shopping, outdoor place popular with visitors.",evening
+13,Hiking Trail 13,28.607547369258008,77.26432448270269,outdoor;adventure;nature,"Hiking Trail 13 is a outdoor, adventure, nature place popular with visitors.",evening
+14,Park 14,28.62192025116823,77.26799636975811,outdoor;family;relax,"Park 14 is a outdoor, family, relax place popular with visitors.",morning
+15,Restaurant 15,28.58819769811076,77.26917606232819,food;indoor;romance,"Restaurant 15 is a food, indoor, romance place popular with visitors.",afternoon
+16,Market 16,28.59830999119074,77.21555949114682,food;shopping;outdoor,"Market 16 is a food, shopping, outdoor place popular with visitors.",evening
+17,Beach 17,28.569219784059968,77.24224598036066,outdoor;relax;water,"Beach 17 is a outdoor, relax, water place popular with visitors.",afternoon
+18,Hiking Trail 18,28.635752307194522,77.28783197960601,outdoor;adventure;nature,"Hiking Trail 18 is a outdoor, adventure, nature place popular with visitors.",morning
+19,Beach 19,28.544870869281567,77.19487837648688,outdoor;relax;water,"Beach 19 is a outdoor, relax, water place popular with visitors.",morning
+20,Hiking Trail 20,28.53705641020731,77.26162541132241,outdoor;adventure;nature,"Hiking Trail 20 is a outdoor, adventure, nature place popular with visitors.",morning
+21,Museum 21,28.645611490992106,77.2435885761084,art;history;indoor,"Museum 21 is a art, history, indoor place popular with visitors.",evening
+22,Park 22,28.585892010130486,77.18512200794984,outdoor;family;relax,"Park 22 is a outdoor, family, relax place popular with visitors.",morning
+23,Beach 23,28.633701402320938,77.19237667420401,outdoor;relax;water,"Beach 23 is a outdoor, relax, water place popular with visitors.",all_day
+24,Hiking Trail 24,28.638516994052615,77.17205657217012,outdoor;adventure;nature,"Hiking Trail 24 is a outdoor, adventure, nature place popular with visitors.",evening
+25,Hiking Trail 25,28.53902832615889,77.21661529274395,outdoor;adventure;nature,"Hiking Trail 25 is a outdoor, adventure, nature place popular with visitors.",morning
+26,Museum 26,28.62450990292207,77.14611105149932,art;history;indoor,"Museum 26 is a art, history, indoor place popular with visitors.",morning
+27,Hiking Trail 27,28.543491513431512,77.15068054837441,outdoor;adventure;nature,"Hiking Trail 27 is a outdoor, adventure, nature place popular with visitors.",evening
+28,Restaurant 28,28.69217834592497,77.19301498839748,food;indoor;romance,"Restaurant 28 is a food, indoor, romance place popular with visitors.",morning
+29,Hiking Trail 29,28.629654574191544,77.1922313307171,outdoor;adventure;nature,"Hiking Trail 29 is a outdoor, adventure, nature place popular with visitors.",morning
+30,Hiking Trail 30,28.683393957248324,77.22228588720819,outdoor;adventure;nature,"Hiking Trail 30 is a outdoor, adventure, nature place popular with visitors.",all_day
+31,Market 31,28.604691337948946,77.21967202819418,food;shopping;outdoor,"Market 31 is a food, shopping, outdoor place popular with visitors.",morning
+32,Hiking Trail 32,28.678454211523942,77.27500510191845,outdoor;adventure;nature,"Hiking Trail 32 is a outdoor, adventure, nature place popular with visitors.",all_day
+33,Restaurant 33,28.58815454308777,77.1896765850995,food;indoor;romance,"Restaurant 33 is a food, indoor, romance place popular with visitors.",morning
+34,Museum 34,28.62887670617348,77.16191463253452,art;history;indoor,"Museum 34 is a art, history, indoor place popular with visitors.",afternoon
+35,Beach 35,28.65573936851555,77.19189759533062,outdoor;relax;water,"Beach 35 is a outdoor, relax, water place popular with visitors.",morning
+36,Museum 36,28.542734359267175,77.25219744768259,art;history;indoor,"Museum 36 is a art, history, indoor place popular with visitors.",afternoon
+37,Market 37,28.68370602894067,77.2824282335685,food;shopping;outdoor,"Market 37 is a food, shopping, outdoor place popular with visitors.",morning
+38,Restaurant 38,28.577558774726832,77.23733921476462,food;indoor;romance,"Restaurant 38 is a food, indoor, romance place popular with visitors.",morning
+39,Hiking Trail 39,28.687978609176913,77.1824481936451,outdoor;adventure;nature,"Hiking Trail 39 is a outdoor, adventure, nature place popular with visitors.",all_day
+40,Museum 40,28.629374782699315,77.14551377976751,art;history;indoor,"Museum 40 is a art, history, indoor place popular with visitors.",afternoon
