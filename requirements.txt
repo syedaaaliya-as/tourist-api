@@ -8,3 +8,5 @@ python-multipart
 geopy
 haversine
 python-dotenv
+flask
+gunicorn
